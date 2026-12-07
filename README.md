@@ -255,7 +255,7 @@ python tools/make_zip.py --with_models    # also include trained weights; about 
 
 ## Roadmap
 
-- [ ] Demo video link in the report
+- [x] Demo video link in the report (see LINKS.md)
 - [ ] Multiple seeds and confidence intervals for the 250-tweet test set
 - [ ] Larger scratch model or longer MLM pretraining
 - [ ] Class-weighted loss for the negative class

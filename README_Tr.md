@@ -255,7 +255,7 @@ python tools/make_zip.py --with_models    # eğitilmiş ağırlıklar da dahil; 
 
 ## Yol Haritası
 
-- [ ] Rapora demo video bağlantısı
+- [x] Rapora demo video bağlantısı (bkz. LINKS.md)
 - [ ] 250 tweetlik test kümesi için çoklu seed ve güven aralığı
 - [ ] Daha büyük sıfırdan model veya daha uzun MLM ön eğitimi
 - [ ] Negatif sınıf için sınıf ağırlıklı kayıp
